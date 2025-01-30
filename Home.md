@@ -1,1 +1,1 @@
-Welcome to the Blood-and-Stars wiki!
+Добро пожаловать в Глоссарий мира "Кровь и Звёзды".
